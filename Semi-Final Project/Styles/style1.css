@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Glory;
+}
+
+.intro{
+    background-color: black;
+    text-align: center;
+    color:white;
+    font-size: 14px;
+    height: 38px;
+    padding-top: 9px;
+
+}
+.sign{
+    text-decoration: white solid underline;
+    font-family: Glory;
+    font-weight: 500;
+    
+}
+.head{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    justify-content: space-between;
+    .shop{
+        font-size: 38px;
+        font-weight: 700;
+        font-family: Glory;
+        padding-top: 13px
+        
+    }
+    .four{
+        display: flex;
+        gap: 24px;
+        padding: 30px;
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .search{
+        width: 400px;
+        height: 48px;
+        border-radius: 40px;
+        border: none;
+        color:#00000066;
+       background-color:  #F0F0F0;
+       font-size: 16px;
+       font-weight: 400;
+       text-align: left;
+       margin-top: 15px;
+      
+        
+    }
+    .icons1{
+        margin: 30px;
+    }
+}
+.main{
+    
+background-repeat: no-repeat;
+background-size: contain;
+background-position: right bottom;
+    height: 666px;
+        font-weight: 700;
+        font-size: 64px;
+        padding-left: 100px;
+        padding-top: 103px;
+.browse{
+    font-size: 16px;
+    font-weight: 400;
+    color: #00000099;
+    padding-right: 600px;
+    padding-top: 32px;
+}
+.shop1{
+    background-color: black;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 16px 54px;
+    width: 210px;
+    height: 52px;
+}
+.sales{
+    display: flex;
+    gap: 50px;
+    padding-top: 48px;
+}
+
+.span{
+    font-size: 40px;
+    font-weight: 700;
+}
+.num1{
+    
+            font-size: 16px;
+            font-weight: 400;
+            color: #00000099;
+        
+
+    }
+        .num2{
+
+            font-size: 16px;
+            font-weight: 400;
+            color: #00000099;
+        
+
+    }
+        .num3{
+
+            font-size: 16px;
+            font-weight: 400;
+            color: #00000099;
+        
+
+    }
+
+
+
+
+
+ background-image:url(../images/Rectangle\ 2.png)
+   
+
+}
+.words{
+    display: flex;
+    justify-content: space-between;
+    
+    gap: 40px;
+    color: white;
+    background-color: black;
+    font-weight: 900;
+    margin: 0;
+    padding: 44px 100px;
+    font-size: 50px;
+    height: 122px;
+
+}
+.clothes{
+
+    img{
+        width: 260px;
+    }
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+width: calc(100% - 4*10 / 4);
+
+}
+.new1{
+    font-size: 48px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    margin-top: 72px;
+    margin-bottom: 55px;
+}
+.view{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    button{
+        margin-bottom: 60px;
+        border: 1px #0000001A solid;
+        padding:16px 54px 12px ;
+        background-color: white;
+        margin-top: 36px;
+        text-align: center;
+        border-radius:62px ;
+        font-size: 16px;
+        font-weight: 500;
+        color: #000000;
+    }
+    
+    
+}
+.card1{
+    font-size: 20px;
+        font-weight: 700;
+        margin-top:16px ;
+        text-align: left;
+}
+.card2{
+    font-size: 20px;
+        font-weight: 700;
+        margin-top:16px ;
+        text-align: left;
+}
+.card3{
+    font-size: 20px;
+        font-weight: 700;
+        margin-top:16px ;
+        text-align: left;
+}
+.card4{
+    font-size: 20px;
+        font-weight: 700;
+        margin-top:16px ;
+        text-align: left;
+}
+.stars
+{
+    svg{
+        padding: 0;
+        color: yellow;
+    }
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    .rate{
+        margin-right: 10px;
+    }
+}
+.price{
+    margin-top: 10px;
+}
+.percent{
+    color: red;
+    background-color: #FF33331A;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 33px;
+    margin-left: 20px;
+}
+.delete{
+    display: none;
+}
+
+
+@media (max-width: 991px){
+    .head{
+        padding-left: 40px;
+        padding-right: 40px;
+        .search{
+            width: 250px;
+        }
+    }
+    .main{
+        height: auto;
+        padding: 70px 40px 450px;
+        font-size: 48px;
+        background-size: contain;
+        background-position: bottom center;
+        background-repeat: no-repeat;
+        .browse{
+            padding-right: 100px;
+        }
+    }
+    .words{
+        height: auto;
+        padding: 30px 40px;
+        font-size: 36px;
+    }
+    .clothes{
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px){
+    .head{
+        padding-left: 20px;
+        padding-right: 20px;
+        .four{
+            gap: 12px;
+            padding: 30px 10px;
+            font-size: 14px;
+        }
+        .search{
+            width: 200px;
+        }
+    }
+    .main{
+        padding: 50px 20px 380px;
+        font-size: 40px;
+        .browse{
+            padding-right: 0;
+        }
+        .sales{
+            gap: 25px;
+        }
+        .span{
+            font-size: 32px;
+        }
+    }
+    .words{
+        padding: 25px 20px;
+        font-size: 28px;
+        gap: 20px;
+    }
+    .new1{
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 600px){
+    .head{
+        padding-left: 15px;
+        padding-right: 15px;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 10px;
+        .menu{
+            display: block;
+            width: 24px;
+            height: 24px;
+        }
+        .shop{
+            font-size: 28px;
+            padding-top: 0;
+        }
+        .four{
+            display: none;
+        }
+        .search{
+            width: 100%;
+            flex: 1;
+            margin-top: 0;
+            height: 42px;
+            font-size: 14px;
+        }
+        .icons1{
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0;
+        }
+    }
+    .main{
+        padding: 35px 15px 300px;
+        font-size: 32px;
+        .sales{
+            flex-direction: column;
+            gap: 15px;
+        }
+        .span{
+            font-size: 26px;
+        }
+    }
+    .words{
+        font-size: 20px;
+        padding: 20px 15px;
+        height: auto;
+    }
+    .clothes{
+        flex-direction: column;
+        align-items: center;
+    }
+    .new1{
+        font-size: 28px;
+    }
+}
